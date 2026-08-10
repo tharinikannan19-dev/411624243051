@@ -1,0 +1,27 @@
+#list {
+    margin-top: 20px;
+}
+
+.task {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px;
+
+    margin-top: 10px;
+
+    background: #f1f1f1;
+
+    border-radius: 6px;
+
+    font-size: 17px;
+}
+
+.buttons button {
+    margin-left: 5px;
+}
+
+.error {
+    color: red;
+}
